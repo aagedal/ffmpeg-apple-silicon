@@ -54,6 +54,24 @@ if ! command -v pkg-config &> /dev/null; then
     exit 1
 fi
 
+if ! command -v autoconf &> /dev/null || ! command -v autoreconf &> /dev/null; then
+    echo "ERROR: autoconf is required but not installed"
+    echo "Install with: brew install autoconf"
+    exit 1
+fi
+
+if ! command -v automake &> /dev/null; then
+    echo "ERROR: automake is required but not installed"
+    echo "Install with: brew install automake"
+    exit 1
+fi
+
+if ! command -v glibtoolize &> /dev/null; then
+    echo "ERROR: GNU libtool (glibtoolize) is required but not installed"
+    echo "Install with: brew install libtool"
+    exit 1
+fi
+
 echo "All required tools found!"
 echo ""
 

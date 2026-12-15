@@ -8,7 +8,7 @@ Use this checklist to track your build progress manually if needed.
 
 - [ ] Verify you're on an Apple Silicon Mac: `uname -m` should show `arm64`
 - [ ] Install Homebrew (if not already installed)
-- [ ] Install build dependencies: `brew install cmake meson ninja pkg-config git`
+- [ ] Install build dependencies: `brew install cmake meson ninja pkg-config git autoconf automake libtool`
 - [ ] Install Xcode Command Line Tools: `xcode-select --install`
 - [ ] Verify all tools are available: run `./build.sh` and check for errors
 

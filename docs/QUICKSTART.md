@@ -6,7 +6,7 @@
 
 ```bash
 # Install build tools
-brew install cmake meson ninja pkg-config git
+brew install cmake meson ninja pkg-config git autoconf automake libtool
 
 # Install Xcode Command Line Tools if not already installed
 xcode-select --install
