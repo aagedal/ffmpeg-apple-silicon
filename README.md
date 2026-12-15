@@ -47,7 +47,7 @@ The dependency pins below were audited against their upstream stable releases on
 Install required build tools via Homebrew:
 
 ```bash
-brew install cmake meson ninja pkg-config git
+brew install cmake meson ninja pkg-config git autoconf automake libtool
 ```
 
 You'll also need Xcode Command Line Tools:
